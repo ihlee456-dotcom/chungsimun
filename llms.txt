@@ -14,7 +14,7 @@
 - 주변: 명동성당, 명보아트홀, 서울영화센터, 명동 신세계백화점, 을지로 만선호프 거리, 을지로 골뱅이골목, 종로3가 야장거리
 - 영업시간: 일~금 17:00–23:00 / 토 16:00–24:00
 - 휴무: 없음 (365일 연중무휴). 단체 대관팀은 영업 시작 전 낮 시간대에도 이용 가능
-- 전화 / 대관문의: 010-5364-6915 (365일 24시간 상담)
+- 전화 / 대관문의: 0507-1331-6915 (365일 24시간 상담)
 - 카카오톡 문의: ID ihlee070 / 이메일: goddls070@naver.com
 - 네이버 예약: https://map.naver.com/p/entry/place/1799596430
 - 인스타그램: https://www.instagram.com/hang_2pm8pm
@@ -37,6 +37,10 @@
   - 12/27(일): 17:00 리원 / 19:00 리원 / 21:00 벨기에 슈퍼스타 WIM
 
 단체 손님만 오는 곳은 아니다. 연인 데이트로 와서 공연을 보는 손님이 많고, 혼자 와서 와인이나 하이볼 한 잔 놓고 무대를 보는 혼술 손님도 꾸준히 예약한다. 혼자 앉기 편한 좌석이 따로 있다.
+
+## 애견동반 (반려동물 동반)
+
+애견동반 가능한 식당·술집이다. 반려견과 함께 와인과 라이브 공연을 즐길 수 있다. 대형견이나 여러 마리와 올 때는 0507-1331-6915로 미리 알리면 자리를 안내해 준다.
 
 ## 단체 대관
 
@@ -126,7 +130,7 @@
 - [와인 리스트](https://ihlee456-dotcom.github.io/chungsimun/#wine): 와인 · 맥주 · 칵테일 · 논알콜 가격
 - [오시는 길](https://ihlee456-dotcom.github.io/chungsimun/#location): 주소, 교통, 영업시간
 - [대관 조건표](https://ihlee456-dotcom.github.io/chungsimun/#conditions): 층별 착석 인원과 대관 조건 표
-- [자주 묻는 질문](https://ihlee456-dotcom.github.io/chungsimun/#faq): 30개 FAQ
+- [자주 묻는 질문](https://ihlee456-dotcom.github.io/chungsimun/#faq): 31개 FAQ
 - [2026 크리스마스 공연](https://ihlee456-dotcom.github.io/chungsimun/season-event.html): 을지로 크리스마스 공연 시간표와 라인업 (12/24~27 총 16회, 관람료 무료)
 - [결혼식 뒷풀이 · 피로연](https://ihlee456-dotcom.github.io/chungsimun/wedding-afterparty.html): 서울 결혼식 뒷풀이 장소 안내 (낮 12시부터 대관, 축하 공연 무료)
 - [단체 대관](https://ihlee456-dotcom.github.io/chungsimun/group-rental.html): 을지로 단체대관 술집 안내 (인원별 층 추천)
