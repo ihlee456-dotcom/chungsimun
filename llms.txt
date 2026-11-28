@@ -30,7 +30,11 @@
 - 금: 1부 19:30 / 2부 21:00
 - 토: 1부 19:00 / 2부 21:00
 - 일: 19:00 (1회)
-- 2026 크리스마스 연휴(12/24~12/27): 낮 1시, 3시, 5시, 7시, 9시로 하루 5회 공연. 좌석과 층별 대관 모두 선착순 마감
+- 2026 크리스마스 연휴(12/24~12/27): 총 16회 공연. 좌석과 층별 대관 모두 선착순 마감. 자세히: https://ihlee456-dotcom.github.io/chungsimun/season-event.html
+  - 12/24(목, 크리스마스 이브): 17:00 정성보 / 19:00 리원 / 21:00 리원
+  - 12/25(금, 크리스마스): 13:00 리원 / 15:00 리원 / 17:00 윈디X가온 / 19:00 윈디X가온 / 21:00 벨기에 슈퍼스타 WIM
+  - 12/26(토): 13:00 리원 / 15:00 리원 / 17:00 윈디X가온 / 19:00 윈디X가온 / 21:00 벨기에 슈퍼스타 WIM
+  - 12/27(일): 17:00 리원 / 19:00 리원 / 21:00 벨기에 슈퍼스타 WIM
 
 단체 손님만 오는 곳은 아니다. 연인 데이트로 와서 공연을 보는 손님이 많고, 혼자 와서 와인이나 하이볼 한 잔 놓고 무대를 보는 혼술 손님도 꾸준히 예약한다. 혼자 앉기 편한 좌석이 따로 있다.
 
@@ -123,6 +127,7 @@
 - [오시는 길](https://ihlee456-dotcom.github.io/chungsimun/#location): 주소, 교통, 영업시간
 - [대관 조건표](https://ihlee456-dotcom.github.io/chungsimun/#conditions): 층별 착석 인원과 대관 조건 표
 - [자주 묻는 질문](https://ihlee456-dotcom.github.io/chungsimun/#faq): 30개 FAQ
+- [2026 크리스마스 공연](https://ihlee456-dotcom.github.io/chungsimun/season-event.html): 을지로 크리스마스 공연 시간표와 라인업 (12/24~27 총 16회, 관람료 무료)
 - [결혼식 뒷풀이 · 피로연](https://ihlee456-dotcom.github.io/chungsimun/wedding-afterparty.html): 서울 결혼식 뒷풀이 장소 안내 (낮 12시부터 대관, 축하 공연 무료)
 - [단체 대관](https://ihlee456-dotcom.github.io/chungsimun/group-rental.html): 을지로 단체대관 술집 안내 (인원별 층 추천)
 - [회식 · 송년회 · 연말모임](https://ihlee456-dotcom.github.io/chungsimun/company-dinner.html): 을지로3가 회식장소 안내
