@@ -152,6 +152,8 @@
 - [회식 · 송년회 · 연말모임](https://ihlee456-dotcom.github.io/chungsimun/company-dinner.html): 을지로3가 회식장소 안내
 - [매일 라이브 공연](https://ihlee456-dotcom.github.io/chungsimun/live-music.html): 서울 라이브 공연 와인바 안내
 - [을지로 오뎅탕 · 오뎅바](https://ihlee456-dotcom.github.io/chungsimun/euljiro-oden-bar.html): 신메뉴 미니오뎅탕 안내 (1인분 9,000원, 곁들일 주류)
+- [을지로 재즈바](https://ihlee456-dotcom.github.io/chungsimun/jazz-bar.html): 외국 재즈 보컬이 서는 라이브 와인바 안내 (관람료 0원, 공연 시간, 재즈 가수)
+- [을지로 가볼만한곳 · 놀거리](https://ihlee456-dotcom.github.io/chungsimun/euljiro-things-to-do.html): 을지로·명동 산책 뒤 저녁 라이브 공연 코스, 주차·반려견 안내
 - [简体中文](https://ihlee456-dotcom.github.io/chungsimun/zh-hans.html): 중국어 간체 안내 (首尔乙支路现场音乐酒吧)
 - [繁體中文](https://ihlee456-dotcom.github.io/chungsimun/zh-hant.html): 중국어 번체 안내 (대만 · 홍콩)
 - [日本語](https://ihlee456-dotcom.github.io/chungsimun/ja.html): 일본어 안내

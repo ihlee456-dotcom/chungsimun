@@ -131,3 +131,11 @@ td strong{color:var(--accent)}
   .kv tbody th{white-space:normal;width:38%}
 }
 @media(min-width:521px){.pt .call .t-short{display:none}}
+
+/* 사진·영상 갤러리 */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:18px;align-items:start}
+.gal figure{margin:0}
+.gal img,.gal video{width:100%;height:auto;border-radius:var(--r-sm);background:var(--surface);display:block}
+.gal video{aspect-ratio:9/16;object-fit:cover}
+.gal figcaption{font-size:.82rem;color:var(--muted);margin-top:6px;line-height:1.4}
+.gal-v{grid-template-columns:repeat(auto-fill,minmax(150px,260px))}
