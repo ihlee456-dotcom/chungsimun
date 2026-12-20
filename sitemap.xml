@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
@@ -76,7 +76,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/group-rental.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -96,7 +96,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/live-music.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -106,7 +106,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/en.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/es.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -126,7 +126,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/fr.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/zh-hans.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -167,7 +167,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/zh-hant.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/ja.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -190,5 +190,9 @@
   <url>
     <loc>https://ihlee456-dotcom.github.io/chungsimun/euljiro-things-to-do.html</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://ihlee456-dotcom.github.io/chungsimun/info.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
