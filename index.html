@@ -1514,6 +1514,7 @@ if(n)gtag('event',n,{link_url:h});});
     </div>
     <ul class="guide-grid">
       <li><a class="guide-card rv" href="season-event.html"><span class="g-k">CHRISTMAS 2026</span><b>을지로 크리스마스 공연</b><span class="g-d">12/24~27 총 16회 · 벨기에 슈퍼스타 WIM</span></a></li>
+      <li><a class="guide-card rv d1" href="new-year-party.html"><span class="g-k">NEW YEAR 2027 · 1월</span><b>을지로 신년회 장소 · 시무식 대관</b><span class="g-d">대관료 0원 · 낮 12시부터 · 10~145명</span></a></li>
       <li><a class="guide-card rv d1" href="wedding-afterparty.html"><span class="g-k">결혼식 뒷풀이 · 피로연</span><b>서울 결혼식 뒷풀이 장소</b><span class="g-d">낮 12시부터 대관 · 대관료 0원 · 축하 공연 무료</span></a></li>
       <li><a class="guide-card rv d1" href="group-rental.html"><span class="g-k">단체 대관</span><b>을지로 단체대관 술집</b><span class="g-d">1층 20석 · 2층 75석 · 3층 50석 · 최대 145명</span></a></li>
       <li><a class="guide-card rv d2" href="company-dinner.html"><span class="g-k">회식 · 송년회 · 연말모임</span><b>을지로3가 회식장소</b><span class="g-d">을지로3가역 도보 8분 · 층 단독 사용</span></a></li>
@@ -1600,7 +1601,7 @@ if(n)gtag('event',n,{link_url:h});});
         <nav class="flinks" aria-label="푸터 링크">
           <a href="#live">매일 공연</a><a href="#rental">단체 대관</a><a href="#menu">메뉴</a>
           <a href="#vip">최태원 회장 방문</a><a href="#location">오시는 길</a><a href="#faq">FAQ</a>
-          <a href="info.html">영업시간 · 공식 정보</a><a href="season-event.html">크리스마스 공연</a><a href="wedding-afterparty.html">결혼식 뒷풀이</a><a href="group-rental.html">단체 대관</a><a href="company-dinner.html">회식 · 송년회</a><a href="live-music.html">라이브 공연</a><a href="euljiro-oden-bar.html">을지로 오뎅탕</a><a href="jazz-bar.html">을지로 재즈바</a><a href="euljiro-things-to-do.html">을지로 가볼만한곳</a><a href="en.html" hreflang="en">English</a><a href="es.html" hreflang="es">Español</a><a href="fr.html" hreflang="fr">Français</a><a href="zh-hans.html" hreflang="zh-Hans">简体中文</a><a href="zh-hant.html" hreflang="zh-Hant">繁體中文</a><a href="ja.html" hreflang="ja">日本語</a>
+          <a href="info.html">영업시간 · 공식 정보</a><a href="season-event.html">크리스마스 공연</a><a href="new-year-party.html">신년회 · 시무식</a><a href="wedding-afterparty.html">결혼식 뒷풀이</a><a href="group-rental.html">단체 대관</a><a href="company-dinner.html">회식 · 송년회</a><a href="live-music.html">라이브 공연</a><a href="euljiro-oden-bar.html">을지로 오뎅탕</a><a href="jazz-bar.html">을지로 재즈바</a><a href="euljiro-things-to-do.html">을지로 가볼만한곳</a><a href="en.html" hreflang="en">English</a><a href="es.html" hreflang="es">Español</a><a href="fr.html" hreflang="fr">Français</a><a href="zh-hans.html" hreflang="zh-Hans">简体中文</a><a href="zh-hant.html" hreflang="zh-Hant">繁體中文</a><a href="ja.html" hreflang="ja">日本語</a>
           <a href="https://map.naver.com/p/entry/place/1799596430" target="_blank" rel="noopener">네이버 지도</a>
           <a href="https://www.instagram.com/hang_2pm8pm" target="_blank" rel="noopener">인스타그램</a>
           <a href="https://www.youtube.com/@2pm8pm76" target="_blank" rel="noopener">유튜브</a>
@@ -1667,6 +1668,17 @@ if(n)gtag('event',n,{link_url:h});});
     pop.hidden = true;
     document.body.style.overflow = "";
     var pv = pop.querySelector("video"); if(pv) pv.pause();
+  }
+  /* 12/28부터 신년회 안내로 자동 전환, 2027-02-01부터 팝업 종료 */
+  var nowT = Date.now();
+  if(pop && nowT >= Date.parse("2027-02-01T00:00:00+09:00")) pop = null;
+  else if(pop && nowT >= Date.parse("2026-12-28T00:00:00+09:00")){
+    KEY = "hang2pm8pm_newyear_hidden_until";
+    pop.querySelector(".tag").textContent = "NEW YEAR 2027";
+    document.getElementById("popTitle").innerHTML = "새해 첫 모임,<br>대관료 <span class=\"cnt num\">0</span>원입니다";
+    pop.querySelector(".pop-body > p").innerHTML = "1월 신년회 · 시무식 단체 대관. <strong class=\"hl\">10명부터 145명까지</strong>, 낮 12시부터 층 단독으로 쓰실 수 있습니다.";
+    pop.querySelector(".pop-times").hidden = true; pop.querySelector(".pop-times").style.display = "none";
+    pop.querySelector(".pop-note").innerHTML = "1월에도 매일 무료 라이브 공연이 있습니다. <a href=\"new-year-party.html\">신년회 · 시무식 안내 보기</a>";
   }
   if(pop && !hiddenToday()){
     setTimeout(function(){
